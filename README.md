@@ -37,8 +37,7 @@ rồi vào http://localhost:8765
 ```
 assets/css/style.css   toàn bộ style
 assets/js/main.js      dữ liệu sản phẩm, header/footer, giỏ hàng
-assets/img/            ảnh cắt từ bản thiết kế
-
+assets/img/            ảnh cắt từ bản thiết kế (2x)
 ```
 
 Font: Be Vietnam Pro (Google Fonts). Chữ trang trí (Hoa Miền Đá, About Us, Mission) dùng ảnh cắt từ thiết kế.
